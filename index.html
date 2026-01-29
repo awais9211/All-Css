@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Working</title>
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@800&display=swap">
+    <style>
+        /* text align Examples font weight text decoration line hieght letter spacing */
+        body {
+            background-color: aqua;
+            font-style: italic;
+            border-width: 5px;
+            border-color: black;
+            border-style: inset;
+            margin: 0px;
+            font-family: sans-serif;
+        }
+
+        h1,
+        h2 {
+            /* hexadecimal color system */
+            color: purple;
+            background-color: #ffffff;
+            text-align-last: center;
+            font-weight: 700;
+            text-decoration: underline:darkslatebluelue;
+            font-size: 33px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        button {
+            background-color: yellowgreen;
+            color: aqua;
+        }
+
+        p {
+            /* line height & letter spacing text property  */
+            /* Font family property */
+            color: black;
+            background: rgb(223, 160, 61);
+            text-align: center;
+            font-weight: 700;
+            line-height: normal;
+            letter-spacing: normal;
+        }
+
+        p {
+            color: aquamarine;
+        }
+
+        /* ID slecotrs Examples */
+        #Logout:hover {
+            color: antiquewhite;
+            background-color: black;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Font size Examples */
+        p {
+            font-size: x-large;
+            font-family: sans-serif;
+        }
+
+        /* Slectors Examples */
+        /* first universal selector and element selectors */
+        * {
+            color: purple;
+        }
+
+        button {
+            color: black;
+            background-color: aqua;
+        }
+
+        /* Class selectors examples */
+        span {
+            background-color: green;
+            color: blue;
+        }
+
+        /* descandant selectors examples */
+        footer a {
+            color: green;
+        }
+
+        input+button {
+            color: blue;
+            background-color: red;
+        }
+
+        p+button {
+            background-color: brown;
+            color: yellow;
+        }
+
+        /* direct child selectors examples */
+        div>li {
+            color: blue;
+            background-color: red;
+        }
+
+        li>ol {
+            color: skyblue;
+            background-color: darkcyan;
+        }
+
+        /* Attribut selectors examples here */
+        input[type="password"] {
+            color: green;
+            background-color: blue;
+        }
+
+        input[type="text"] {
+            color: aqua;
+            background-color: blueviolet;
+        }
+
+        /* psuedo classes examples of hover and actice and nth of type */
+        button:hover {
+            background-color: orange;
+            color: green;
+            text-decoration: underline;
+            font-size: 15px;
+        }
+
+        button:active {
+            color: black;
+            background-color: blue;
+        }
+
+        p:hover {
+            color: blueviolet;
+            background-color: orchid;
+        }
+
+        :nth-of-type(3) {
+            background-color: seagreen;
+        }
+
+        /* pseudo elements examples here */
+        /* first letter and first line And sleection examples here */
+        p::first-letter {
+            color: red;
+            font-size: 30px;
+        }
+
+        p::first-line {
+            color: brown;
+            font-size: 25px;
+        }
+
+        p::selection {
+            background-color: yellow;
+        }
+
+        /* h1,
+        h2 {
+            color: teal;
+        } */
+        /* wtf specifity examples hear */
+        section p {
+            background-color: teal;
+            color: olive;
+        }
+
+        button {
+            background-color: magenta;
+        }
+
+        /* css box model Width and height */
+        div {
+            width: 300px;
+            height: 75px;
+            background-color: rgb(223, 160, 61);
+        }
+
+        /* border and radius with three types */
+        #one {
+            background-color: green;
+            border-width: 5px;
+            border-color: black;
+            border-style: solid;
+            box-sizing: border-box;
+            border-left-color: grey;
+            border-right-color: navajowhite;
+        }
+
+        #two {
+            background-color: blue;
+            border-width: 5px;
+            border-color: orange;
+            border-style: inset;
+            border-radius: 50px;
+            padding: 10px 50px 20px;
+            margin: 10px;
+        }
+
+        h1 {
+            background-color: aquamarine;
+            border-width: 4px;
+            border-color: rebeccapurple;
+            border-style: solid;
+        }
+
+        button {
+            border-width: 5px;
+            border-color: red;
+            border-style: dashed solid;
+            border-radius: 30px;
+            border-radius: 80%;
+        }
+
+        table {
+            background-color: yellowgreen;
+            border-width: 5px;
+            border-color: bisque;
+            border-style: groove;
+            border-left-color: blueviolet;
+            border-right-color: red;
+            border-radius: 10px 60px / 80px
+        }
+
+        p {
+            padding-top: 40px;
+        }
+
+        button {
+            padding: 10px 20px;
+        }
+
+        /* border margin and examples */
+        #nine {
+            background-color: blue;
+            border-width: 5px;
+            border-color: red;
+            border-style: solid;
+            margin: 35px;
+        }
+
+        #five {
+            background-color: palegoldenrod;
+            border-width: 5px;
+            border-color: rgb(8, 56, 40);
+            border-style: solid;
+            border-radius: 10px;
+            margin: 25px;
+        }
+
+        /* display property examples */
+        button {
+            display: block;
+            border-style: inset;
+            border-radius: 10px;
+            background-color: yellow;
+        }
+
+        span {
+            display: inline;
+            background-color: palevioletred;
+            border-width: 5px;
+            border-style: solid;
+            border-radius: 10px;
+            padding: 5px;
+            margin: 25px;
+        }
+
+        div {
+            background-color: olive;
+            border: 5px solid black;
+            width: 50px;
+            height: 50px;
+            display: inline-block;
+            margin: 15px;
+            padding: 10px;
+        }
+
+        section+button {
+            text-align: left;
+        }
+
+        section {
+            background-color: green;
+            width: 200px;
+            height: 200px;
+        }
+
+        div {
+            background-color: blueviolet;
+            color: green;
+            width: 70%;
+            height: 50%;
+        }
+
+        /* percantage examples */
+        h1 {
+            font-size: 40px;
+            line-height: 100%;
+        }
+
+        /* em css units examples */
+        h2 {
+            font-size: 2em;
+            margin-left: 1em;
+        }
+
+        article+p {
+            font-size: 1em;
+        }
+
+        div+button {
+            background-color: green;
+            border: 2px solid black;
+            border-radius: 15px;
+        }
+
+        /* REMS CSS UNITS EXAMPLES */
+        #rems+ul {
+            font-size: 1rem;
+        }
+
+        html {
+            font-size: 20px;
+        }
+
+        /* opacity and alpha channels examples */
+        section {
+            width: 750px;
+            height: 150px;
+            background-color: magenta;
+        }
+
+        #rgba {
+            width: 200px;
+            height: 100px;
+            background-color: rgba(255, 255, 255, 0.5);
+            margin: 21px;
+            opacity: 0.7;
+        }
+
+        #opacity {
+            width: 200px;
+            height: 100px;
+            opacity: 0.6;
+            background-color: grey;
+            color: red;
+        }
+
+        /* Position property and examples */
+        section {
+            width: 400px;
+            height: 200px;
+            background-color: yellow;
+        }
+
+        #static #middle {
+            width: 15%;
+            height: 15%;
+            position: static;
+            right: 50px;
+        }
+
+        #relative #middle {
+            width: 15%;
+            height: 15%;
+            position: relative;
+            top: 60px;
+        }
+
+        #fixed #middle {
+            position: fixed;
+
+        }
+
+        /* css Transitions Examples */
+        #circle {
+            width: 130px;
+            height: 130px;
+            background-color: maroon;
+            transition: 1s ease-in;
+        }
+
+        #circle:hover {
+            background-color: cyan;
+            border-radius: 50%;
+        }
+
+        section div {
+            width: 50px;
+            height: 50px;
+            border: 2px solid black;
+            margin: 5%;
+            border: 2px solid blue;
+        }
+
+        section:hover div {
+            background-color: aquamarine;
+        }
+
+        section {
+            background-color: blue;
+        }
+
+        /* Css Transforms examples rotate scale skew translate */
+        #rotate {
+            width: 15%;
+            height: 15%;
+            transform: rotate(18deg);
+        }
+
+        #scale {
+            width: 15%;
+            height: 15%;
+            transform: scale(0.8);
+        }
+
+        #translate {
+            width: 15%;
+            height: 15%;
+            transform: translate(80px);
+        }
+
+        #skew {
+            width: 15%;
+            height: 15%;
+            transform: skew(15deg);
+        }
+
+        /* fancy button hover effect example */
+        #fancy {
+            background: none;
+            color: navy;
+            border: 2px solid;
+            padding: 1em, 2em;
+            font-size: 1em;
+        }
+
+        #fancy:hover {
+            border-color: yellowgreen;
+            color: white;
+            box-shadow: 3px 3px 5px green;
+            transform: translateY(0.25em);
+            transition: all 1s;
+            cursor: pointer;
+        }
+
+        /* truth background Section or examples */
+        h2 {
+            text-align: center;
+            font-size: 30px;
+            color: red;
+            background-color: maroon;
+        }
+
+        article section {
+            background-color: aqua;
+            background: center/cover no-repeat url(https://images.unsplash.com/photo-1549289524-06cf8837ace5?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D), blueviolet;
+        }
+
+        /* Google Fonts */
+        main {
+            width: 60%;
+            margin: auto;
+            font-family: montserrat, sans-serif;
+            font-size: 3rem;
+            margin-top: 10px;
+        }
+
+        h1 {
+            font-weight: 700;
+        }
+
+        p {
+            font-weight: 300;
+        }
+
+        /* photo analog code examples */
+        img {
+            width: 20%;
+            height: 15%;
+            margin: 1.66%;
+        }
+
+        /* Part 2 of phot blod code analog */
+        nav {
+            border: 2px solid red;
+            text-transform: uppercase;
+            border-bottom: 2px solid green;
+            width: 30%;
+            margin-left: 0%;
+            padding: 10px 0;
+            font-family: 'raleway', sans-serif;
+            font-size: 1.5em;
+            background-color: navy;
+        }
+
+        /* Flexbox And its Properties flex direction */
+        article #container {
+            width: 800px;
+            height: 600px;
+            background-color: red;
+            margin: 10px;
+            border: 2px solid black;
+            flex-direction: column;
+            color: black;
+            display: flex;
+            flex-wrap: wrap;
+            align-content: start;
+        }
+
+        #container div {
+            width: 110px;
+            height: 70px;
+            border: 2px solid red;
+            margin: 0px;
+        }
+
+        /* justify content examples property */
+        article #container {
+            justify-content: space-evenly;
+        }
+
+        /* flex wrap examples */
+        article #container {
+            justify-content: start;
+        }
+
+        /* Align Items */
+        article #container {
+            align-items: flex-end;
+            font-size: 1.2em;
+        }
+
+        /* Align content And Align self */
+        div:nth-of-type(2) {
+            align-content: center;
+            align-self: flex-end;
+        }
+
+        /* Align Basis Grow And Shrink */
+        #basis {
+            width: 1300px;
+            height: 330px;
+            border: 2px solid black;
+            color: red;
+            background-color: #fff255;
+            margin: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            flex-direction: row;
+            align-content: center;
+        }
+
+        #basis div {
+            width: 150px;
+            height: 120px;
+            border: 2px solid salmon;
+            margin: 0px;
+            text-align: center;
+            flex-basis: 250px;
+        }
+
+        #grow {
+            width: 1300px;
+            height: 300px;
+            border: 2px solid black;
+            color: red;
+            background-color: #fff255;
+            margin: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            flex-direction: row;
+            align-content: center;
+        }
+
+        #grow div {
+            width: 150px;
+            height: 120px;
+            border: 2px solid salmon;
+            margin: 0px;
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        #Shrink {
+            width: 500px;
+            height: 450px;
+            border: 2px solid black;
+            color: red;
+            background-color: #fff255;
+            margin: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            flex-direction: row;
+            align-content: center;
+        }
+
+        #Shrink div {
+            width: 150px;
+            height: 120px;
+            border: 2px solid salmon;
+            margin: 0px;
+            max-width: 200px;
+            text-align: center;
+            flex-shrink: 1;
+        }
+
+        /* Felx shorthand property */
+        #shorthand {
+            width: 70%;
+            height: 70%;
+            border: 3px solid black;
+            margin: 10px;
+            display: flex;
+            background-color: blueviolet;
+        }
+
+        #shorthand .sidebar {
+            background-color: #fff255;
+            border: 2px solid olive;
+            flex: 1 2 250px;
+        }
+
+        #shorthand .mountain {
+            background-color: greenyellow;
+            flex: 2 1 400px;
+        }
+
+        /* Media Queries Examples here */
+        @media(max-width:1000px) {
+            h1 {
+                color: royalblue;
+            }
+        }
+
+        @media(max-width:800px) {
+            h1 {
+                color: olivedrab;
+            }
+        }
+
+        a {
+            border: 2px solid orangered;
+            background-color: #fff255;
+            color: brown;
+        }
+
+        /* Responsive design */
+        @media(max-width:580px) {
+            h1 {
+                font-size: 3em;
+            }
+
+            article {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        article {
+            display: flex;
+            font-size: 1.5em;
+            justify-content: space-evenly;
+            display: flex;
+            flex: 1;
+            max-width: 40%;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- inline style and backgroung color here -->
+    <h1>Css Page</h1>
+    <hr>
+    <button>Submit</button><a href="google.com">Google</a>
+    <!-- color and backgroung color examples -->
+    <h1>Color example</h1>
+    <hr>
+    <p>Lorem ipsum dolor sit amet, <a href="google.com">consectetur</a> adipisicing elit. Sunt tempora molestiae
+        voluptatem enim asperiores qui
+        sapiente itaque expedita, doloribus quas fuga rem assumenda suscipit sit tempore consequuntur. Aspernatur magnam
+        iusto, suscipit ipsa corrupti dolorum voluptas!</p>
+    <h1><i>Text properties</i></h1>
+    <hr>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaque doloremque distinctio voluptates inventore sint
+        ducimus?</p>
+    <h1><i>Font size</i></h1>
+    <hr>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, unde.</p>
+    <h1><i>Font family</i></h1>
+    <hr>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque nobis praesentium maiores nesciunt similique
+        minus.</p>
+    <!-- Css main slectors  -->
+    <h1><i>Css Selectors</i></h1>
+    <hr>
+    <li>
+        <ol>
+            <li><b>Universal and element selectors</b></li>
+            <li><b>Class selectors</b></li>
+            <li><b>IDSelectors</b></li>
+            <li><b>Descendent Selectors</b></li>
+            <li><b>Adjacent Selectors</b></li>
+            <li><b>Attribute selectors</b></li>
+        </ol>
+    </li>
+    <h2>Universal Selectors & Element Selectors</h2>
+    <hr>
+    <p>It can select everything in the document</p>
+    <p>It Can select two or more elements</p>
+    <h1>ID Selectors</h1>
+    <hr>
+    <p>It can select element with id selector "#logout"</p>
+    <button style="background-color: red; color: orange;" id="Signout">Sign out</button>
+    <button id="Logout">Log out</button>
+    <h1>Class Slectors</h1>
+    <hr>
+    <p>It can select elements with class of(.)complete</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste repudiandae tenetur inventore culpa suscipit
+        aliquam vero aperiam <span> pariatur</span> autem quae necessitatibus ad perferendis a laborum aspernatur,
+        explicabo esse
+        non mollitia?</p>
+    <!-- descendant selectors examples -->
+    <h1>Descendent Selectors</h1><br>
+    <hr>
+    <p>It can select all 'a' that are nested inside an 'li'</p>
+    <button>Submit</button>
+    <footer>
+        <li>Examples
+            <ul>
+                <li><a href="https://google.com">Google</a><br></li>
+                <li><a href="https://youtube.com">youtube</a><br></li>
+                <li><a href="https://facebook.com">facebook</a></li>
+            </ul>
+        </li>
+    </footer>
+    <!-- Adjacent Selectors and example -->
+    <h1>Adjacent Selectors</h1>
+    <hr>
+    <p>It can select only the paragraph that are immediatly preceeded by 'h1'</p>
+    <input type="search" name="serach" id="search" placeholder="search">
+    <button>Search</button>
+    <!-- Driect child selectors -->
+    <h1>Direct Child Selectors</h1>
+    <hr>
+    <p>It can select only the list element that are direct with div element</p>
+    <div>
+        <li>Some Fruits
+            <ol>
+                <li>Orange</li>
+                <li>Banana</li>
+                <li>Apple</li>
+                <li>Mango</li>
+            </ol>
+        </li>
+    </div>
+    <!-- Attribute selector Examples  -->
+    <h1>Attribute Selectors</h1>
+    <hr>
+    <p>It can select all input elements where the type Attribute is set to "text" & {} is used in this selectors</p>
+    <input type="password" placeholder="Password">
+    <button>Enter</button>
+    <input type="text" placeholder="name">
+    <button>Serach</button>
+    <h1>psuedo classes</h1>
+    <hr>
+    <p>In this Classes a keyword added to a selectors that are specifies a special state of the selector elements</p>
+    <p text-align="left">Examples here. "It can change text decoration also". </p>
+    <button>!hover!</button><button>"Active"</button>
+    <h1>psuedo Elements</h1>
+    <hr>
+    <p>Keywords added to a selector that lets you a style a particular part of selected element "::" this sign is used
+        in this selector</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iure tempora hic quidem soluta, voluptas quis sapiente
+        dicta rerum autem natus repellat dolore deleniti ex doloremque ipsum exercitationem incidunt! Sunt, explicabo
+        non qui impedit porro voluptate.</p>
+    <h1>Css CasCade</h1>
+    <hr>
+    <h2>Examples</h2>
+    <p>The order your styles are declared in and linked in matter</p>
+    <h1>WTF Specifity</h1>
+    <hr>
+    <section>
+        <p>What happen when confilicting styles target same element</p>
+    </section>
+    <button>Serach</button>
+    <!-- CSS INHERITANCE TOPIC -->
+    <h1>CSS Inheritance</h1>
+    <hr>
+    <p> It controls what happens when no value is specified for a property on an element.</p>
+    <h1>Box Model</h1>
+    <hr>
+    <p>Everything in a css is box model </p>
+    <h1>Width and height</h1>
+    <hr>
+    <p>The width CSS property sets an element's width. By default, it sets the width of the content area, but if
+        box-sizing is set to border-box, it sets the width of the border area.</p>
+    <button>Examples</button>
+    <div>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus dolorum rerum, architecto quidem
+        similique beatae.</div>
+    <div>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam aliquam amet repellat. Ipsum iusto modi natus!
+    </div>
+    <h1>border and Radius</h1>
+    <hr>
+    <p id="one">The border shorthand CSS property sets an element's border. It sets the values of border-width,
+        border-style, and
+        border-color.</p>
+    <p id="two">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Esse dolore repudiandae ipsum?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure inventore corrupti adipisci dolorum ipsa
+        laboriosam ut ab amet possimus qui.</p>
+    <button>border</button>
+    <table>
+        <tr>
+            <td>
+                <ol>
+                    <li>heavy</li>
+                    <li>Nice</li>
+                    <li>to have</li>
+                </ol>
+            </td>
+        </tr>
+    </table>
+    <h1>Padding</h1>
+    <hr>
+    <p>The padding CSS shorthand property sets the padding area on all four sides of an element at once.It is also a
+        Space between content box and border of elemenr.</p>
+    <button>PAD ME</button>
+    <h1>Margin</h1>
+    <hr>
+    <p id="nine">The margin CSS shorthand property sets the margin area on all four sides of an element.</p>
+    <h1>Display property</h1>
+    <hr>
+    <p id="five">The display CSS property sets whether an element is treated as a block or inline box and the layout
+        used for its
+        children, such as flow layout, grid or flex.</p>
+    <button>Display</button>
+    <button>property</button>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. <span>I am Span!!!!!</span> Ipsam et aspernatur
+        cupiditate in nostrum eveniet fugiat molestias omnis laborum mollitia at ad provident aliquam, voluptatem illo.
+        Aut autem eos repellendus!</p>
+    <button>They are inline and block element in display property</button>
+    <div>Helo</div>
+    <div>world</div>
+    <div>Offer</div>
+    <h1>Css Basics Units</h1>
+    <hr>
+    <p>A CSS unit determines the size of a property you're setting for an element or its content</p>
+    <section>
+        <button>Relatives
+            <li>
+                <ol>
+                    <li>-em</li>
+                    <li>-rem</li>
+                    <li>vh</li>
+                    <li>Vw</li>
+                    <li>-%</li>
+                </ol>
+            </li>
+        </button>
+        <button>Absolute
+            <li>
+                <ol>
+                    <li>-px</li>
+                    <li>-PT</li>
+                    <li>-Cm</li>
+                    <li>-In</li>
+                    <li>-Mm</li>
+                </ol>
+            </li>
+        </button>
+    </section>
+    <br>
+    <h1>Example of %</h1>
+    <hr>
+    <section>
+        <div>I AM Intelligent</div>
+    </section>
+    <h1>Css Units EM</h1>
+    <hr>
+    <p> Font size of the parent, in the case of typographical properties like font-size, and font size of the element
+        itself, in the case of other properties like width</p>
+    <h2>Em Examples</h2>
+    <article></article>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laborum tempore quae, quisquam a, cupiditate
+        obcaecati porro voluptatibus nulla corrupti quod rem et laboriosam voluptatum aliquid eveniet, eius debitis
+        vero? Id.</p>
+    </article>
+    <button>Click Me</button>
+    <h1>REMS CSS UNIT(Root ems)</h1>
+    <hr>
+    <p>In CSS rem stands for “root em”, a unit of measurement that represents the font size of the root element. This
+        means that 1rem equals the font size of the html element</p>
+    <article id="rems">
+        <ol>
+            <li>Balls
+                <ul>
+                    <li>hard
+                        <ul>
+                            <li>Tape</li>
+                            <li>poppet</li>
+                            <li>practice</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li>Bats</li>
+            <li>kits</li>
+        </ol>
+    </article>
+    <h1>opacity and alpha channel</h1>
+    <hr>
+    <p> The opacity property sets the opacity level for an element. The opacity-level describes the transparency-level,
+        where 1 is not transparent at all, 0.5 is 50% see-through, and 0 is completely transparent.</p>
+    <section>
+        <div id="rgba">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi odio iusto tempore.
+        </div>
+    </section>
+    <section>
+        <div id="opacity">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi odio iusto tempore.
+        </div>
+    </section>
+    <h1>Postion Property</h1>
+    <hr>
+    <p>The position CSS property sets how an element is positioned in a document. The top, right, bottom, and left
+        properties determine the final location of positioned elements.</p>
+    <button>static Example</button>
+    <section id="static">
+        <div id="middle"></div>
+        <div id="middle"></div>
+        <div id="middle"></div>
+    </section>
+    <button>Relatives Example</button>
+    <section id="relative">
+        <div id="middle"></div>
+        <div id="middle"></div>
+        <div id="middle"></div>
+    </section>
+    <button>Fixed Examples</button>
+    <section id="fixed">
+        <button>They are fixed in same place</button>
+        <div></div>
+        <div id="middle"></div>
+        <div></div>
+    </section>
+    <h1>CSS Transitions</h1>
+    <hr>
+    <p>CSS transitions provide a way to control animation speed when changing CSS properties. Instead of having property
+        changes take effect immediately, </p>
+    <table>
+        <li>Transitions Property Names
+            <ol>
+                <li>Duration</li>
+                <li>Property name</li>
+                <li>Time Functions</li>
+                <li>Delay</li>
+            </ol>
+        </li>
+    </table>
+    <section>
+        <div id="circle"></div>
+    </section>
+    <section>
+        <div></div>
+        <div></div>
+        <div></div>
+    </section>
+    <h1>Css Transforms</h1>
+    <hr>
+    <p>The transform CSS property lets you rotate, scale, skew, or translate an element. It modifies the coordinate
+        space of the CSS visual formatting model.</p>
+    <table>
+        <li>Transform Property Names
+            <ol>
+                <li>Matrix</li>
+                <li>Translate(42px,20px etc)</li>
+                <li>Rotate(30deg,90deg etc)</li>
+                <li>scale(0.7,2 etc)</li>
+                <li>Skew(15deg,0.06turns,0.07turn etc)</li>
+            </ol>
+        </li>
+    </table>
+    <button>For Rotate</button>
+    <section id="rotate">
+        <button>Transform Me!</button>
+        <hr>
+        <button>Quickly work!</button>
+        <hr>
+        <button>More Efficient!</button>
+    </section>
+    <hr>
+    <button>FOr Scale</button>
+    <section id="scale">
+        <button>Transform Me!</button>
+        <hr>
+        <button>Quickly work!</button>
+        <hr>
+        <button>More Efficient!</button>
+    </section>
+    <hr>
+    <button>For Translate</button>
+    <section id="translate">
+        <button>Transform Me!</button>
+        <hr>
+        <button>Quickly work!</button>
+        <hr>
+        <button>More Efficient!</button>
+    </section>
+    <hr>
+    <button>For Skew</button>
+    <section id="skew"><button>Transform Me!</button>
+        <hr>
+        <button>Quickly work!</button>
+        <hr>
+        <button>More Efficient!</button>
+    </section>
+    <h1>Fancy Button Hover Effect</h1>
+    <hr>
+    <p>These CSS buttons come with a cool aura effect of text and colors when you hover over them.</p>
+    <table>
+        <li>Important Note For Fancy Button
+            <ol>
+                <li>All transitions Transfrom and cursor pointer added</li>
+                <li>Box Shadow added</li>
+                <li>Text-shadow added</li>
+                <li>Different From Other</li>
+                <li>background none</li>
+            </ol>
+        </li>
+    </table>
+    <button id="fancy">Hover Me
+    </button>
+    <h1>Truth background</h1>
+    <hr>
+    <p>The background shorthand CSS property sets all background style properties at once, such as color, image, origin
+        and size, or repeat method.</p>
+    <table>
+        <li>Important Note
+            <ol>
+                <li>Background Image</li>
+                <li>Background size(Cover or Contain img)</li>
+                <li>Background repeat</li>
+                <li>Background position</li>
+                <li>Background attachment</li>
+            </ol>
+        </li>
+    </table>
+    <article>
+        <section>
+            <button>Background image</button>
+            <h2>I Am Intelligent</h2>
+        </section>
+    </article>
+    <h1>Google Font Is Amazing</h1>
+    <hr>
+    <p>If you do not want to use any of the standard fonts in HTML, you can use Google Fonts. Google Fonts are free to
+        use, and have more than 1000 fonts to choose from.</p>
+    <main>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Praesentium, fugit sequi voluptatibus optio culpa
+            sapiente?</p>
+    </main>
+    <h1>Photo Blog Code Analog(Part 1)</h1>
+    <hr>
+    <p>This Analog code use to set the width and height of img in app.css. we can use multiple image with same width and
+        height with use of this analog code.</p>
+    <nav>Photos blog</nav>
+    <img src="https://cache2.pakwheels.com/system/car_version_specification_pictures/150/original/1.jpg?1679030700"
+        alt="Error">
+    <img src="https://cdn.shopify.com/s/files/1/0278/9159/7379/files/7_70f28dd8-f77b-4796-9061-e02e4a40ef97_480x480.jpg?v=1668870655"
+        alt="Error">
+    <img src="https://imgcdn.zigwheels.pk/large/gallery/exterior/14/117/toyota-fortuner-front-medium-view-111430.jpg"
+        alt="Error">
+    <img src="https://cache3.pakwheels.com/system/car_generation_pictures/6395/original/Audi_A8_Front.jpg?1650614651"
+        alt="Error">
+    <h1>Photo Blog Code Analog(Part 2)</h1>
+    <hr>
+    <p>This Analog code use to set the width and height of img in app.css. we can use multiple image with same width and
+        height with use of this analog code</p>
+    <nav>Part 2 of Photo blog</nav>
+    <img src="https://cache3.pakwheels.com/ad_pictures/7883/chinese-bikes-other-2023-78832690.webp" alt="NO"><img
+        src="https://cache3.pakwheels.com/ad_pictures/7883/chinese-bikes-other-2023-78832690.webp" alt="No">
+    <img src="https://cache3.pakwheels.com/ad_pictures/7883/chinese-bikes-other-2023-78832690.webp" alt="NO">
+    <img src="https://cache3.pakwheels.com/ad_pictures/7883/chinese-bikes-other-2023-78832690.webp" alt="No">
+    <img src="https://cache3.pakwheels.com/ad_pictures/7883/chinese-bikes-other-2023-78832690.webp" alt="NO">
+    <span>Hello <span></span>world</span>
+    <h1>CSS Flex Box(INTRO)</h1>
+    <hr>
+    <nav>What Is Flexbox</nav>
+    <p>Flexbox is a one-dimensional layout method for arranging items in rows or columns. Items flex (expand) to fill
+        additional space or shrink to fit into smaller spaces.</p>
+    <h1>Flex Direction</h1>
+    <hr>
+    <p>The flex-direction CSS property sets how flex items are placed in the flex container defining the main axis and
+        the direction </p>
+    <article>
+        <nav>Here Are Flexbox</nav>
+        <section id="container">
+            <div style="background-color: aquamarine;">ONE </div>
+            <div style="background-color: yellowgreen;">TWO</div>
+            <div style="background-color: green;">THREE</div>
+            <div style="background-color: blueviolet;">FOUR</div>
+    </article>
+    </section>
+    <h1>Justify Content</h1>
+    <hr>
+    <p>The CSS justify-content property defines how the browser distributes space between and around content items along
+        the main-axis of a flex container</p>
+    <nav>Justifyt Content</nav>
+    <article>
+        <section id="container">
+            <div style="background-color: aquamarine;">ONE </div>
+            <div style="background-color: yellowgreen;">TWO</div>
+            <div style="background-color: green;">THREE</div>
+            <div style="background-color: blueviolet;">FOUR</div>
+        </section>
+    </article>
+    <h1>Flex Wrap</h1>
+    <hr>
+    <p>The flex-wrap CSS property sets whether flex items are forced onto one line or can wrap onto multiple lines. If
+        wrapping is allowed, it sets the direction that lines are stacked.</p>
+    <article>
+        <section id="wrap">
+            <div style="background-color: aquamarine;">ONE </div>
+            <div style="background-color: yellowgreen;">TWO</div>
+            <div style="background-color: green;">THREE</div>
+            <div style="background-color: blueviolet;">FOUR</div>
+            <div style="background-color: blue;">Five</div>
+        </section>
+    </article>
+    <h1>Align-items</h1>
+    <hr>
+    <p>The CSS align-items property sets the align-self value on all direct children as a group. In Flexbox, it controls
+        the alignment of items on the Cross Axis.</p>
+    <article>
+        <section id="container">
+            <div style="background-color: aquamarine; height: 130px;">ONE </div>
+            <div style="background-color: yellowgreen; height: 100px;">TWO</div>
+            <div style="background-color: green; height: 70px;">THREE</div>
+            <div style="background-color: blueviolet; height: 50px;">FOUR</div>
+            <div style="background-color: #fff255; height: 30px;">Five</div>
+            <div style="background-color: red; height: 50px;">FOUR</div>
+            <div style="background-color: navy; height: 30px;">Five</div>
+            <div style="background-color:maroon; height: 50px;">FOUR</div>
+            <div style="background-color:orange; height: 30px;">Five</div>
+        </section>
+    </article>
+    <h1>Align Content and Align Self</h1>
+    <hr>
+    <nav>ALign Content</nav>
+    <p>The CSS align-content property sets the distribution of space between and around content items along a flexbox's
+        cross-axis or a grid's block axis.</p>
+    <nav>Align Self</nav>
+    <p>The align-self CSS property overrides a grid or flex item's align-items value. In Grid, it aligns the item inside
+        the grid area. In Flexbox, it aligns the item on the cross axis.</p>
+    <nav>Align content</nav>
+    <article>
+        <section id="container">
+            <div style="background-color: aquamarine;">ONE </div>
+            <div style="background-color: yellowgreen;">TWO</div>
+            <div style="background-color: green;">THREE</div>
+            <div style="background-color: blueviolet;">FOUR</div>
+            <div style="background-color: #fff255;">Five</div>
+            <div style="background-color: red;">FOUR</div>
+        </section>
+    </article>
+    <h1>Flex Basis,Grow and shrink</h1>
+    <hr>
+    <nav>Basis</nav>
+    <p>The flex-basis CSS property sets the initial main size of a flex item. It sets the size of the content box unless
+        otherwise set with box-sizing.</p>
+    <nav>Grow</nav>
+    <p>The flex-grow CSS property sets the flex grow factor, which specifies how much of the flex container's remaining
+        space should be assigned to the flex item's main size.</p>
+    <nav>shrink</nav>
+    <p>The flex-shrink CSS property sets the flex shrink factor of a flex item. If the size of all flex items is larger
+        than the flex container, items shrink to fit according to flex-shrink.</p>
+    <button>For Basis</button>
+    <section id="basis">
+        <div style="background-color: green;"></div>
+        <div style="background-color: blueviolet;"></div>
+        <div style="background-color: orange;"></div>
+        <div style="background-color: red;"></div>
+    </section>
+    <button>For grow</button>
+    <section id="grow">
+        <div style="background-color: green;"></div>
+        <div style="background-color: blueviolet;"></div>
+        <div style="background-color: orange;"></div>
+        <div style="background-color: red;"></div>
+    </section>
+    <button>For Shrink</button>
+    <section id="Shrink">
+        <div style="background-color: green;"></div>
+        <div style="background-color: blueviolet;"></div>
+        <div style="background-color: orange;"></div>
+        <div style="background-color: red;"></div>
+    </section>
+    <h1>Flex shorthand</h1>
+    <hr>
+    <p>The various flex properties are usually specified using the flex shorthand property that combines flex-grow ,
+        flex-shrink and flex-basis .</p>
+    <section id="shorthand">
+        <div class="sidebar"></div>
+        <div class="mountain"></div>
+        <div class="sidebar"></div>
+    </section>
+    <h1>Responsive design and media queries</h1>
+    <hr>
+    <nav>Responsive Design</nav>
+    <p>Responsive web design (RWD) is a web design approach to make web pages render well on all screen sizes and
+        resolutions while ensuring good usability.</p>
+    <nav>Media queries</nav>
+    <p>CSS media queries are a key component of responsive design that allow you to apply CSS styles depending on the
+        presence or value of device characteristics.</p>
+    <h1>Media Queries</h1>
+    <hr>
+    <p>Media queries allow you to apply CSS styles depending on a device's general type (such as print vs. screen) or
+        other characteristics such as screen resolution or browser </p>
+    <h1>Responsive nav</h1>
+    <hr>
+    <p>Responsive web design (RWD) is a web design approach to make web pages render well on all screen sizes and
+        resolutions while ensuring good usability.</p>
+    <article>
+        <a href="google.com">Google</a>
+        <ul>
+            <li>
+                <a href="facebook.comn">Facebook</a>
+            </li>
+            <li>
+                <a href="youtube.com">Youtube</a>
+            </li>
+            <a href="#signup">Login Here</a>
+        </ul>
+    </article>
+</body>
+
+</html>
